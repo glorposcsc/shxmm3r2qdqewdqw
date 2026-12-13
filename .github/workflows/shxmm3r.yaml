@@ -8,7 +8,7 @@ jobs:
   build:
     strategy:
       matrix:
-        board: [nissa, octopus]
+        board: [dedede, grunt, nissa, octopus, zork, hana, corsola ]
 
     runs-on: ubuntu-latest
     steps:
