@@ -1,3 +1,4 @@
+
 on:
   workflow_dispatch:
 
@@ -7,8 +8,9 @@ permissions:
 jobs:
   build:
     strategy:
+      fail-fast: false
       matrix:
-        board: [dedede, grunt, nissa, octopus, zork, hana, corsola ]
+        board: [dedede, grunt, nissa, octopus, zork, hana, corsola]
 
     runs-on: ubuntu-latest
     steps:
